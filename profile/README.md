@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="https://github.com/vantoralabs.png" width="110" alt="Vantora Labs logo">
+
 # Vantora Labs
 
-### Build. Scale. Thrive.
+### Engineering Growth. Elevating Businesses.
 
-Digital growth & technology studio helping businesses build, scale, and thrive online.
+Digital growth & technology studio helping businesses grow and lead online.
 
 </div>
 
@@ -26,4 +28,4 @@ Vantora Labs is a digital growth and technology company. We combine innovative t
 
 ## Work With Us
 
-Have a project in mind? Connect with us on [LinkedIn](https://www.linkedin.com/company/vantoralabs) and let's build something that grows.
+Have a project in mind? Connect with us on [LinkedIn](https://www.linkedin.com/company/vantoralabs) and let's engineer your growth.
