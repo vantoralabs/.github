@@ -6,13 +6,11 @@
 
 ### Engineering Growth. Elevating Businesses.
 
-Digital growth & technology studio helping businesses grow and lead online.
-
 </div>
 
 ---
 
-Vantora Labs is a digital growth and technology company. We combine innovative technology, strategic marketing, creative solutions, and intelligent automation to turn business potential into measurable progress and lasting success.
+Vantora Labs is a digital growth and technology company helping businesses build, scale, and thrive in the modern digital landscape. Through innovative technology, strategic marketing, creative solutions, and intelligent automation, we transform business potential into measurable progress and lasting success.
 
 ## What We Do
 
